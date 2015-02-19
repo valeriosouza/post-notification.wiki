@@ -39,8 +39,10 @@ Make different settings, with different users and multiple posts and make sure a
 
 It is recommended to enable WP_DEBUG to check for errors.
 
-`define( 'WP_DEBUG', true );
-define( 'WP_DEBUG_LOG', false );
-define( 'WP_DEBUG_DISPLAY', true );`
+`define( 'WP_DEBUG', true );`
+
+`define( 'WP_DEBUG_LOG', false );`
+
+`define( 'WP_DEBUG_DISPLAY', true );`
 
 We await your help to make a plugin better.
